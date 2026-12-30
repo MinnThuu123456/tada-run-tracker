@@ -1,0 +1,4 @@
+node_modules
+dist
+google-apps-script
+.env.local
